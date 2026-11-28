@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<robot name="rrbot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:include filename="$(find course_practice_pkg)/urdf/rrbot_description.urdf.xacro"/>
+  <xacro:include filename="$(find course_practice_pkg)/urdf/rrbot.materials.xacro"/>
+
+  <link name="world"/>
+  <xacro:rrbot parent="world" prefix="">
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+  </xacro:rrbot>
+</robot>

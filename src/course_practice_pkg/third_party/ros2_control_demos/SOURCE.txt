@@ -1,0 +1,5 @@
+Source: https://github.com/ros-controls/ros2_control_demos
+Branch: humble
+Commit: 9f21994
+Copied: RRBot description xacro, materials xacro, RViz configuration
+License: Apache-2.0; see LICENSE in this directory
